@@ -1,0 +1,72 @@
+# ==========================================
+# SportSphere .gitignore — Security & Cleanup
+# ==========================================
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & secrets (keep .env.example as safe template)
+.env
+.env.*
+!.env.example
+*.local
+secrets.json
+secrets.yaml
+secrets.yml
+config.local.*
+
+# AWS credentials, keys, certificates & SSH files
+.aws/
+credentials
+credentials.json
+aws_credentials*
+*.pem
+*.key
+*.ppk
+*.crt
+*.cer
+*.csr
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Local runtime databases & temporary files
+instance/demo_data.json
+instance/*.tmp
+instance/*.bak
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+*.log
+logs/
+
+# Testing & coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# IDE, editors & OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
